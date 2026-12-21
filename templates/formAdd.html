@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ajouter une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- method precise la methode http post, vu dans les slides 121, 122 et 131 -->
+    <form id="formAdd" action="/addPerson" method="POST">
+        <!-- les attributs name sont les cles lues par request.form, vu dans le slide 132 -->
+        <p><label>Nom: <input type="text" name="nom" required></label></p>
+        <p><label>Prenom: <input type="text" name="prenom" required></label></p>
+        <p><label>Points: <input type="number" name="points" min="0" required></label></p>
+        <button class="btn btn-primary" type="submit">Ajouter</button>
+        <!-- le lien Annuler retourne a la route / , vu dans le slide 105 -->
+        <a class="btn btn-primary" href="/">Annuler</a>
+    </form>
+</body>
+</html>

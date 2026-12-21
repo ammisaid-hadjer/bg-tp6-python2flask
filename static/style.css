@@ -1,0 +1,17 @@
+/* les fichiers css doivent etre place dans le dossier static, slide 115 */
+body { font-family: Arial, sans-serif; font-size: 13px; margin: 20px; }
+#container { width: 700px; border: 1px solid #ddd; padding: 10px; }
+#tablePersons { width: 100%; border-collapse: collapse; }
+#tablePersons th { background: #0077b6; color: #fff; padding: 8px; }
+#tablePersons td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+#tablePersons td:first-child, #tablePersons td:nth-child(4), #tablePersons td:last-child { text-align: center; }
+#resume { display: flex; justify-content: space-between; background: #eee; padding: 8px; }
+#buttons { display: flex; justify-content: flex-end; gap: 6px; margin-top: 10px; }
+#buttons form { margin: 0; }
+.btn { border: none; color: #fff; padding: 6px 12px; cursor: pointer; text-decoration: none; display: inline-block; font-size: 12px; }
+.btn-console { background: #b8860b; }
+.btn-delete { background: #ff0000; }
+.btn-add { background: #00b300; }
+.btn-primary { background: #0077b6; padding: 8px 20px; }
+#formAdd, #formDelete { border: 1px solid #000; padding: 20px; width: 320px; }
+#dataJson { border: 1px solid #000; padding: 15px; }

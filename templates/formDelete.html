@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <form id="formDelete" action="/deletePerson" method="POST">
+        <!-- lattribut name="id" est la cle lue par request.form, vu dans le slide 132 -->
+        <p><label>ID: <input type="number" name="id" min="1" required></label></p>
+        <button class="btn btn-primary" type="submit">Supprimer</button>
+
+        <a class="btn btn-primary" href="/">Annuler</a>
+    </form>
+</body>
+</html>

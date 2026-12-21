@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- le html doit etre place dans le dossier templates, vu dans les slides 115 -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des personnes</title>
+    <!-- le fichier css est dans le dossier static, vu dans le slide 115 -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <table id="tablePersons">
+            <tr>
+                <th>N°</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Points</th>
+                <th>Select</th>
+            </tr>
+            <!-- boucle for de jinja sur la liste persons, vu dans le slide 140 -->
+            {% for person in persons %}
+            <tr>
+                <!-- loop.index calcule le num de lignes dynamiquement -->
+                <td>{{ loop.index }}</td>
+                <!-- les doubles accolades affichent une valeur, vu dans le slide 128 -->
+                <td>{{ person["nom"] }}</td>
+                <td>{{ person["prenom"] }}</td>
+                <td>{{ person["points"] }}</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            {% endfor %}
+        </table>
+        <div id="resume">
+            <span id="lignes">{{ lignes }} ligne(s)</span>
+            <span id="points">Total point(s)= {{ points }}</span>
+        </div>
+        <div id="buttons">
+            <!-- chaque bouton ouvre une route flask, vu dans les slides 105 et 121 -->
+            <form action="/dataJson" method="GET"><button class="btn btn-console" type="submit">Console Tableau</button></form>
+            <form action="/formDelete" method="GET"><button class="btn btn-delete" type="submit">Supprimer</button></form>
+            <form action="/formAdd" method="GET"><button class="btn btn-add" type="submit">Ajouter</button></form>
+        </div>
+    </div>
+</body>
+</html>
